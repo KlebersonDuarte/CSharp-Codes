@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\bin\Debug\Prod.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\bin\Debug\Prod.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\bin\Debug\Prod.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\obj\Debug\Prod.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\obj\Debug\Prod.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\obj\Debug\Prod.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\obj\Debug\Prod.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Prod\Prod\obj\Debug\Prod.exe.config

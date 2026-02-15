@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\bin\Debug\FuncaoMaiorValor.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\bin\Debug\FuncaoMaiorValor.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\bin\Debug\FuncaoMaiorValor.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\obj\Debug\FuncaoMaiorValor.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\obj\Debug\FuncaoMaiorValor.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\obj\Debug\FuncaoMaiorValor.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\obj\Debug\FuncaoMaiorValor.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FuncaoMaiorValor\FuncaoMaiorValor\obj\Debug\FuncaoMaiorValor.exe.config

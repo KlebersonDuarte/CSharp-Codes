@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\obj\Debug\tbControlada.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\obj\Debug\tbControlada.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\bin\Debug\tbControlada.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\bin\Debug\tbControlada.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\bin\Debug\tbControlada.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\obj\Debug\tbControlada.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\obj\Debug\tbControlada.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\tbControlada\tbControlada\obj\Debug\tbControlada.exe.config

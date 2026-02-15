@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\bin\Debug\ContadorPersonalizado.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\bin\Debug\ContadorPersonalizado.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\bin\Debug\ContadorPersonalizado.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\obj\Debug\ContadorPersonalizado.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\obj\Debug\ContadorPersonalizado.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\obj\Debug\ContadorPersonalizado.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\obj\Debug\ContadorPersonalizado.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContadorPersonalizado\ContadorPersonalizado\obj\Debug\ContadorPersonalizado.exe.config

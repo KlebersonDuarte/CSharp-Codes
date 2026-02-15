@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\ContarRepeticoes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0021E66F-E597-4E75-B48F-D48F81AA9C20}|ContarRepeticoes\\ContarRepeticoes.csproj|c:\\users\\dilson\\onedrive\\\u00E1rea de trabalho\\codigos\\c#\\contarrepeticoes\\contarrepeticoes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0021E66F-E597-4E75-B48F-D48F81AA9C20}|ContarRepeticoes\\ContarRepeticoes.csproj|solutionrelative:contarrepeticoes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\ContarRepeticoes\\ContarRepeticoes\\Program.cs",
+              "RelativeDocumentMoniker": "ContarRepeticoes\\Program.cs",
+              "ToolTip": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\ContarRepeticoes\\ContarRepeticoes\\Program.cs",
+              "RelativeToolTip": "ContarRepeticoes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:12:04.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

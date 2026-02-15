@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\bin\Debug\InverterArray.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\bin\Debug\InverterArray.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\bin\Debug\InverterArray.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\obj\Debug\InverterArray.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\obj\Debug\InverterArray.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\obj\Debug\InverterArray.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\obj\Debug\InverterArray.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\InverterArray\InverterArray\obj\Debug\InverterArray.exe.config

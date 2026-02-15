@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\obj\Debug\Teste.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\obj\Debug\Teste.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\bin\Debug\Teste.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\bin\Debug\Teste.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\bin\Debug\Teste.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\obj\Debug\Teste.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\obj\Debug\Teste.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Teste\Teste\obj\Debug\Teste.exe.config

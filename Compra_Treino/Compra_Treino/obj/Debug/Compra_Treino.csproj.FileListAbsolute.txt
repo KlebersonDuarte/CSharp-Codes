@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\bin\Debug\Compra_Treino.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\bin\Debug\Compra_Treino.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\bin\Debug\Compra_Treino.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\obj\Debug\Compra_Treino.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\obj\Debug\Compra_Treino.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\obj\Debug\Compra_Treino.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\obj\Debug\Compra_Treino.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Compra_Treino\Compra_Treino\obj\Debug\Compra_Treino.exe.config

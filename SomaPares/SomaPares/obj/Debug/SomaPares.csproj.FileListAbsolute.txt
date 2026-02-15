@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\bin\Debug\SomaPares.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\bin\Debug\SomaPares.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\bin\Debug\SomaPares.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\obj\Debug\SomaPares.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\obj\Debug\SomaPares.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\obj\Debug\SomaPares.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\obj\Debug\SomaPares.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\SomaPares\SomaPares\obj\Debug\SomaPares.exe.config

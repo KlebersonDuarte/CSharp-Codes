@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\bin\Debug\FiltroNomes.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\bin\Debug\FiltroNomes.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\bin\Debug\FiltroNomes.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\obj\Debug\FiltroNomes.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\obj\Debug\FiltroNomes.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\obj\Debug\FiltroNomes.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\obj\Debug\FiltroNomes.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\FiltroNomes\FiltroNomes\obj\Debug\FiltroNomes.exe.config

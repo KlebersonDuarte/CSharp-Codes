@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\bin\Debug\Mat.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\bin\Debug\Mat.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\bin\Debug\Mat.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\obj\Debug\Mat.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\obj\Debug\Mat.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\obj\Debug\Mat.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\obj\Debug\Mat.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Mat\Mat\obj\Debug\Mat.exe.config

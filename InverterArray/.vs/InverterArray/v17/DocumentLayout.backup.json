@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\InverterArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38C0BF7F-FDFB-4C73-A12B-1E461F96028B}|InverterArray\\InverterArray.csproj|c:\\users\\dilson\\onedrive\\\u00E1rea de trabalho\\codigos\\c#\\inverterarray\\inverterarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C0BF7F-FDFB-4C73-A12B-1E461F96028B}|InverterArray\\InverterArray.csproj|solutionrelative:inverterarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\InverterArray\\InverterArray\\Program.cs",
+              "RelativeDocumentMoniker": "InverterArray\\Program.cs",
+              "ToolTip": "C:\\Users\\Dilson\\OneDrive\\\u00C1rea de Trabalho\\CODIGOS\\C#\\InverterArray\\InverterArray\\Program.cs*",
+              "RelativeToolTip": "InverterArray\\Program.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:51:08.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

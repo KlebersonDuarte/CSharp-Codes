@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\bin\Debug\Calculador.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\bin\Debug\Calculador.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\bin\Debug\Calculador.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\obj\Debug\Calculador.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\obj\Debug\Calculador.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\obj\Debug\Calculador.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\obj\Debug\Calculador.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\Calculador\Calculador\obj\Debug\Calculador.exe.config

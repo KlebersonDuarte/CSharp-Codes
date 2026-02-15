@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\bin\Debug\MaiorMenor.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\bin\Debug\MaiorMenor.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\bin\Debug\MaiorMenor.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\obj\Debug\MaiorMenor.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\obj\Debug\MaiorMenor.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\obj\Debug\MaiorMenor.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\obj\Debug\MaiorMenor.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\MaiorMenor\MaiorMenor\obj\Debug\MaiorMenor.exe.config

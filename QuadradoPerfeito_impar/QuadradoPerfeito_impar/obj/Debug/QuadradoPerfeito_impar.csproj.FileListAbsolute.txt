@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\bin\Debug\QuadradoPerfeito_impar.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\bin\Debug\QuadradoPerfeito_impar.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\bin\Debug\QuadradoPerfeito_impar.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\obj\Debug\QuadradoPerfeito_impar.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\obj\Debug\QuadradoPerfeito_impar.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\obj\Debug\QuadradoPerfeito_impar.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\obj\Debug\QuadradoPerfeito_impar.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\QuadradoPerfeito_impar\QuadradoPerfeito_impar\obj\Debug\QuadradoPerfeito_impar.exe.config

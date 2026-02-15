@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\bin\Debug\Multiplos3ou5.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\bin\Debug\Multiplos3ou5.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\bin\Debug\Multiplos3ou5.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\obj\Debug\Multiplos3ou5.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\obj\Debug\Multiplos3ou5.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\obj\Debug\Multiplos3ou5.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\obj\Debug\Multiplos3ou5.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Multiplos3ou5\Multiplos3ou5\obj\Debug\Multiplos3ou5.exe.config

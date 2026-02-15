@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\bin\Debug\ContarRepeticoes.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\bin\Debug\ContarRepeticoes.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\bin\Debug\ContarRepeticoes.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\obj\Debug\ContarRepeticoes.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\obj\Debug\ContarRepeticoes.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\obj\Debug\ContarRepeticoes.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\obj\Debug\ContarRepeticoes.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CODIGOS\C#\ContarRepeticoes\ContarRepeticoes\obj\Debug\ContarRepeticoes.exe.config

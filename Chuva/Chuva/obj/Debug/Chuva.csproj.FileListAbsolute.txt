@@ -1,0 +1,8 @@
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\bin\Debug\Chuva.exe.config
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\bin\Debug\Chuva.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\bin\Debug\Chuva.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\obj\Debug\Chuva.csproj.AssemblyReference.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\obj\Debug\Chuva.csproj.CoreCompileInputs.cache
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\obj\Debug\Chuva.exe
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\obj\Debug\Chuva.pdb
+C:\Users\Dilson\OneDrive\Área de Trabalho\CÓDIGOS\C#\Chuva\Chuva\obj\Debug\Chuva.exe.config
